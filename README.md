@@ -2,6 +2,8 @@
 
 A customizable prize wheel for making quick, fun decisions. Add your own options, spin the wheel, and celebrate the result.
 
+<img width="681" height="578" alt="{8A76C864-C771-4F56-ADDC-C19D419EA07D}" src="https://github.com/user-attachments/assets/f720bfda-59f2-4aa6-ab25-398a85ed83ba" />
+
 ## Features
 
 - Edit the wheel by entering one choice per line (up to 100 choices).
